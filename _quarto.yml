@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CV.pdf
 
 website:
   title: "Adriana Jacobi"
@@ -14,8 +16,8 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
-      - href: about.qmd
-        text: About
+      - href: cv.qmd
+        text: CV
 
 format:
   html:
