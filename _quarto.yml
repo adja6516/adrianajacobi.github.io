@@ -1,8 +1,9 @@
 project:
   type: website
+  output-dir: docs
 
 website:
-  title: "adrianajacobi.github.io"
+  title: "Adriana Jacobi"
   navbar:
     left:
       - href: index.qmd
@@ -11,9 +12,7 @@ website:
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: cosmo
     css: styles.css
     toc: true
 
