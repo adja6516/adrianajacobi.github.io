@@ -1,8 +1,47 @@
 ---
-title: "adrianajacobi.github.io"
+title: "Adriana Jacobi"
+image: headshot.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 18em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/adja6516
+toc: false
 ---
 
-This is a Quarto website.
+### PhD Candidate in Ecology
+Colorado State University
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+---
 
+## About Me
+
+I am a PhD candidate in the Graduate Degree Program in Ecology at Colorado State University, where I study native plant restoration and plant community dynamics within solar energy landscapes.
+
+My research focuses on ecovoltaics, an approach that co-prioritizes renewable energy generation and ecosystem services. Through field experiments in Colorado and Kansas, I investigate how solar infrastructure influences plant communities and how ecological principles can inform restoration strategies that promote biodiversity.
+
+Broadly, I am interested in understanding how we can balance renewable energy development with biodiversity conservation and ecosystem functioning.
+
+## Research Interests
+
+- Restoration ecology
+- Ecovoltaics
+- Plant community ecology
+- Grassland ecology
+- Biodiversity conservation
+- Renewable energy and ecosystem services
+
+## Education
+
+**Colorado State University**  
+Ph.D. in Ecology | In Progress
+
+**University of Colorado Boulder**  
+B.S. in Ecology and Evolutionary Biology
+
+---
+
+Outside of research, I enjoy birding, skiing, hiking, and spending time outdoors.
