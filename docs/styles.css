@@ -1,1 +1,101 @@
-/* css styles */
+/* =========================================
+   ACADEMIC WEBSITE - CUSTOM STYLES
+   ========================================= */
+
+/* Overall website appearance */
+
+body {
+  background-color: #F8F7F2;
+  color: #303832;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Navigation bar */
+
+.navbar {
+  background-color: #284B3E !important;
+}
+
+.navbar-title {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  color: #FFFFFF !important;
+}
+
+.navbar .nav-link:hover {
+  color: #D5E2D2 !important;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+  color: #284B3E;
+  font-weight: 600;
+}
+
+h2 {
+  border-bottom: 1px solid #8FA58E;
+  padding-bottom: 8px;
+  margin-top: 30px;
+}
+
+/* Links */
+
+a {
+  color: #3F6B50;
+}
+
+a:hover {
+  color: #284B3E;
+}
+
+/* Homepage photograph */
+
+.about-image {
+  border-radius: 12px;
+}
+
+/* Professional profile links */
+
+.about-link {
+  color: #284B3E !important;
+  border-color: #8FA58E !important;
+  border-radius: 5px !important;
+}
+
+.about-link:hover {
+  background-color: #284B3E !important;
+  color: #FFFFFF !important;
+}
+
+/* Horizontal dividers */
+
+hr {
+  border-color: #8FA58E;
+  opacity: 0.6;
+}
+
+/* Figure captions */
+
+figcaption {
+  color: #5E6D62;
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* Tables */
+
+thead {
+  background-color: #284B3E;
+  color: #FFFFFF;
+}
+
+/* Text selection */
+
+::selection {
+  background-color: #D5E2D2;
+  color: #284B3E;
+}

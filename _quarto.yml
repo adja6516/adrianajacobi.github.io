@@ -5,15 +5,20 @@ project:
 website:
   title: "Adriana Jacobi"
   navbar:
+    background: "#284B3E"
+    foreground: "#FFFFFF"
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About
 
 format:
   html:
     theme: cosmo
     css: styles.css
     toc: true
+    fontsize: 1.05em
+    linestretch: 1.6
 
 editor: visual
