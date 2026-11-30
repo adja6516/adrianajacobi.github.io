@@ -20,7 +20,7 @@ about:
       href: https://orcid.org/0009-0009-0414-8487
     - icon: file-earmark-person
       text: CV
-      href: cv.pdf
+      href: Adriana_Jacobi_CV.pdf
 toc: false
 ---
 
