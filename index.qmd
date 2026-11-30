@@ -15,8 +15,8 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/adriana-jacobi
-    - icon: ORCIDiD
-      text: ORCIDiD
+    - icon: ORCiD
+      text: ORCiD
       href: https://orcid.org/0009-0009-0414-8487
     - icon: file-earmark-person
       text: CV

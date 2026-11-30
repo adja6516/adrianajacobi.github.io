@@ -21,7 +21,9 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, light.scss]
+      dark: [darkly, dark.scss]
     css: styles.css
     toc: true
     fontsize: 1.05em

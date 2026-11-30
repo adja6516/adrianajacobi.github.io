@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+
+$body-bg: #182620;
+$body-color: #D6E2D5;
+$primary: #A8C5A2;
+$link-color: #A8C5A2;
+$headings-color: #C1D8BD;
+$navbar-bg: #101C16;
+$navbar-fg: #F8F7F2;
+$border-color: #526D58;
+
+/*-- scss:rules --*/
+
+h2 {
+  border-bottom: 1px solid #526D58;
+}
+
+figcaption {
+  color: #B5C7B5;
+}
+
+::selection {
+  background: #526D58;
+  color: #FFFFFF;
+}
