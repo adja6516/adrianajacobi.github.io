@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
-    - CV.pdf
+    - Adriana_Jacobi_CV.pdf
 
 website:
   title: "Adriana Jacobi"

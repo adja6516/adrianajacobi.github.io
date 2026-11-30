@@ -6,9 +6,21 @@ about:
   image-shape: rounded
   image-width: 18em
   links:
+    - icon: envelope
+      text: Email
+      href: mailto:Adriana.Jacobi@colostate.edu
     - icon: github
       text: GitHub
       href: https://github.com/adja6516
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/adriana-jacobi
+    - icon: ORCIDiD
+      text: ORCIDiD
+      href: https://orcid.org/0009-0009-0414-8487
+    - icon: file-earmark-person
+      text: CV
+      href: cv.pdf
 toc: false
 ---
 

@@ -15,6 +15,14 @@ As solar energy development continues to expand, understanding how solar infrast
 
 **Jack's Solar Garden | Longmont, Colorado**
 
+::: {layout-ncol=2}
+
+![Experimental research plots at Jack's Solar Garden.](images/jacks_solar.jpg)
+
+![Fieldwork at Jack's Solar Garden.](images/jacks_fieldwork.jpg)
+
+:::
+
 Solar photovoltaic arrays create heterogeneous environmental conditions by altering light availability, temperature, and soil moisture. These changes may influence the establishment, composition, and productivity of plant communities.
 
 My research investigates how these novel environmental conditions interact with seed mix diversity to influence native grassland restoration.
