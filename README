@@ -1,0 +1,49 @@
+# Adriana Jacobi | Academic Website
+
+## Project Overview
+
+This personal academic website was developed using Quarto as my final project for Environmental Data Science at Colorado State University.
+
+The website showcases my academic background, research interests, current research projects, teaching experience, and curriculum vitae. My research focuses on restoration ecology, plant community dynamics, and ecovoltaics.
+
+## Live Website
+
+https://adja6516.github.io/adrianajacobi.github.io/
+
+## Tools and Technologies
+
+- RStudio
+- Quarto
+- Markdown
+- YAML
+- HTML
+- CSS
+- Git and GitHub
+- GitHub Pages
+
+## Project Structure
+
+- `index.qmd` — Homepage and academic biography
+- `research.qmd` — Research interests and current research projects
+- `teaching.qmd` — Teaching experience and philosophy
+- `_quarto.yml` — Website configuration and navigation
+- `styles.css` — Customized website styling and color palette
+- `images/` — Research photographs
+- `headshot.jpg` — Professional headshot
+- `Adriana_Jacobi_CV.pdf` — Curriculum vitae
+- `docs/` — Rendered website files used by GitHub Pages
+
+## Reproducibility
+
+To reproduce this website:
+
+1. Clone this GitHub repository.
+2. Open the project in RStudio with Quarto installed.
+3. Navigate to the Build tab and select Render Website.
+4. The rendered website will be generated in the `docs/` directory.
+
+The website is hosted through GitHub Pages using the main branch and the `docs/` directory.
+
+## Acknowledgments
+
+This website was developed using the Quarto website tutorial provided in the Environmental Data Science course at Colorado State University, along with Quarto's online documentation.
