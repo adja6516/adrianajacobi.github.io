@@ -13,57 +13,6 @@ As solar energy development continues to expand, understanding how solar infrast
 
 My current research spans two solar energy landscapes in Colorado and Kansas, providing opportunities to investigate native plant restoration across different environmental and geographic contexts.
 
-```{r}
-#| label: research-map
-#| echo: false
-#| warning: false
-#| message: false
-
-library(leaflet)
-library(tibble)
-
-# Create a dataset of research locations
-research_sites <- tibble(
-  site = c("Jack's Solar Garden", "Garden City"),
-  state = c("Colorado", "Kansas"),
-  latitude = c(40.17, 37.97),
-  longitude = c(-105.13, -100.87),
-  description = c(
-    "Native plant restoration and seed mix diversity",
-    "Grassland restoration at a utility-scale solar facility"
-  )
-)
-
-# Create interactive map
-leaflet(research_sites) |>
-  addProviderTiles(providers$CartoDB.Positron) |>
-  addCircleMarkers(
-    lng = ~longitude,
-    lat = ~latitude,
-    radius = 9,
-    color = "#284B3E",
-    fillColor = "#8FA58E",
-    fillOpacity = 0.9,
-    weight = 2,
-    label = ~site,
-    popup = ~paste0(
-      "<b>", site, "</b><br>",
-      state, "<br><br>",
-      description
-    )
-  ) |>
-  fitBounds(
-    lng1 = -106,
-    lat1 = 36.5,
-    lng2 = -99.5,
-    lat2 = 41.5
-  ) |>
-  addScaleBar(position = "bottomleft")
-```
-
-*Click on each research location to learn more about the project.*
-
-
 
 ## Current Research Projects
 
