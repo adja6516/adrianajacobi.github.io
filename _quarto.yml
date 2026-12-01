@@ -3,6 +3,7 @@ project:
   output-dir: docs
   resources:
     - Adriana_Jacobi_CV.pdf
+    - images/botanical-wallpaper.jpg
 
 website:
   title: "Adriana Jacobi"
