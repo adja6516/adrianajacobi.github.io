@@ -24,7 +24,7 @@ about:
 toc: false
 ---
 
-### PhD Candidate in Ecology
+### PhD Candidate in Ecology 
 Colorado State University
 
 ---

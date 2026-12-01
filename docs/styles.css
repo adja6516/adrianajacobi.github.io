@@ -77,3 +77,108 @@ table {
 html {
   scroll-behavior: smooth;
 }
+/* Botanical wallpaper */
+
+body {
+  background-image: url("images/botanical-wallpaper.jpg");
+  background-size: 650px;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+/* Floating content area */
+
+main.content {
+  background-color: rgba(248, 247, 242, 0.97);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Dark mode */
+
+body.quarto-dark main.content {
+  background-color: rgba(24, 38, 32, 0.97);
+}
+
+/* Colorful section dividers */
+
+h2 {
+  border-bottom: 2px solid #C4A35C;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  main.content {
+    padding: 1.25rem;
+    border-radius: 12px;
+  }
+}
+/* =========================================
+   HOMEPAGE PROFILE BACKGROUND
+   ========================================= */
+
+/* Light mode profile panel */
+
+.quarto-about-trestles .about-entity {
+  background-color: rgba(248, 247, 242, 0.97);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  align-self: flex-start;
+}
+
+/* Dark mode profile panel */
+
+body.quarto-dark .quarto-about-trestles .about-entity {
+  background-color: rgba(24, 38, 32, 0.97);
+}
+
+/* Name styling */
+
+.about-entity .title {
+  color: #284B3E;
+}
+
+body.quarto-dark .about-entity .title {
+  color: #C1D8BD;
+}
+
+/* Professional link buttons */
+
+.about-entity .about-link {
+  background-color: #E3EBDD;
+  color: #284B3E !important;
+  border: 1px solid #8FA58E !important;
+  padding: 8px 12px;
+  border-radius: 8px !important;
+}
+
+/* Link hover effect */
+
+.about-entity .about-link:hover {
+  background-color: #284B3E;
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+/* Dark mode link buttons */
+
+body.quarto-dark .about-entity .about-link {
+  background-color: #354C3E;
+  color: #E3EBDD !important;
+  border-color: #728D76 !important;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+  .quarto-about-trestles .about-entity {
+    padding: 1.25rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+  }
+}
