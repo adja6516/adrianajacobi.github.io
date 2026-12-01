@@ -79,11 +79,11 @@ html {
 }
 /* Botanical wallpaper */
 
-body {
-  background-image: url("images/botanical-wallpaper.jpg");
-  background-size: 650px;
-  background-repeat: repeat;
-  background-attachment: fixed;
+html body {
+  background-image: url("images/botanical-wallpaper.jpg") !important;
+  background-size: 650px !important;
+  background-repeat: repeat !important;
+  background-attachment: fixed !important;
 }
 
 /* Floating content area */
